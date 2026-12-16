@@ -12,13 +12,13 @@
     tier: "photo-1764380746142-b35392fe7428", straw: "photo-1559553156-2e97137af16f",
     pastel: "photo-1761296152332-88ada22be48a", espresso: "photo-1530174883092-c2a7aa3f1cfe"
   };
-  /* foto local (assets/img/NOME.jpg); se não existir, usa a do Unsplash */
+  /* foto local (assets/NOME.jpg); se não existir, usa a do Unsplash */
   const remota = k => `https://images.unsplash.com/${FOTOS[k]}?w=1400&q=80&auto=format&fit=crop`;
-  const foto = k => `assets/img/${k}.jpg`;
+  const foto = k => `assets/${k}.jpg`;
   document.addEventListener("error", e => {
     const img = e.target;
     if (img.tagName === "IMG" && !img.dataset.tentou) {
-      const k = (img.getAttribute("src") || "").match(/assets\/img\/(\w+)\.jpg/);
+      const k = (img.getAttribute("src") || "").match(/assets\/(\w+)\.jpg/);
       if (k && FOTOS[k[1]]) { img.dataset.tentou = 1; img.src = remota(k[1]); }
     }
   }, true);
