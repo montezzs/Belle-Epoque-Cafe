@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Belle Époque Café — Pastelaria francesa no Porto</title>
+<meta name="description" content="Croissants de três dias, tartes, brunch e café de especialidade numa sala de 1908 no Porto. Site de demonstração.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..600;1,6..96,400..500&family=Jost:wght@400;500&family=Noto+Serif+SC:wght@400;600&family=Noto+Sans+SC:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-pagina="inicio">
+<header class="topo" id="topo"></header>
+
+<main>
+  <section class="hero" aria-labelledby="titulo">
+    <div class="wrap">
+      <div>
+        <h1 id="titulo"><span class="linha"><span>Belle</span></span><span class="linha"><span>Époque</span></span></h1>
+        <p class="lead" data-i18n="h_lead"></p>
+        <div class="acoes">
+          <a class="btn" href="visitar.html#reservar" data-i18n="nav_book"></a>
+          <a class="btn claro" href="carta.html" data-i18n="h_cta2"></a>
+        </div>
+      </div>
+      <div class="arco-wrap">
+        <div class="selo" aria-hidden="true">
+          <svg viewBox="0 0 150 150"><defs><path id="circulo" d="M75,75 m-58,0 a58,58 0 1,1 116,0 a58,58 0 1,1 -116,0"/></defs>
+            <circle cx="75" cy="75" r="74" fill="#E9B8AE"/>
+            <text font-family="Jost, sans-serif" font-size="12.5" letter-spacing="2.6" fill="#1C2541"><textPath href="#circulo" data-i18n="stamp"></textPath></text></svg>
+          <span class="centro">B·É</span>
+        </div>
+        <div class="arco"><img data-foto="board" data-w="1200"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="vitrine" aria-labelledby="vitrine-t">
+    <div class="wrap">
+      <div class="cabeca">
+        <div><h2 id="vitrine-t" class="rv" data-i18n="v_t"></h2><p class="rv" data-i18n="v_p"></p></div>
+        <div class="setas"><button type="button" data-mover="-1" aria-label="‹">‹</button><button type="button" data-mover="1" aria-label="›">›</button></div>
+      </div>
+      <div class="pista" id="pista"></div>
+      <p style="margin-top:1.5rem"><a class="ligacao" style="color:var(--po)" href="carta.html" data-i18n="v_link"></a></p>
+    </div>
+  </section>
+
+  <section class="dividido" aria-labelledby="historia-t">
+    <div class="wrap">
+      <div class="colagem">
+        <div class="foto alta arqueada rv"><img data-foto="interior" data-w="900"></div>
+        <div class="foto rv atraso-2"><img data-foto="flour" data-w="600"></div>
+      </div>
+      <div class="rv">
+        <h2 id="historia-t" data-i18n-html="s_t"></h2>
+        <p data-i18n="s_p1"></p><br>
+        <p data-i18n="s_p2"></p><br>
+        <a class="ligacao" href="casa.html" data-i18n="s_link"></a>
+      </div>
+    </div>
+  </section>
+
+  <svg class="ornamento" viewBox="0 0 180 28" aria-hidden="true"><path d="M2 14 C40 14 50 2 70 6 C82 9 82 22 90 22 C98 22 98 9 110 6 C130 2 140 14 178 14" fill="none" stroke="currentColor" stroke-width="1.2"/><circle cx="90" cy="14" r="2.5" fill="currentColor"/></svg>
+
+  <section class="momentos" aria-labelledby="momentos-t">
+    <div class="wrap">
+      <h2 id="momentos-t" class="rv" data-i18n="m_t"></h2>
+      <p class="lead rv" data-i18n="m_p"></p>
+      <div class="grelha">
+        <article class="momento rv"><div class="foto"><img data-foto="cappuccino" data-w="700"></div><p class="hora" data-i18n="m1_h"></p><h3 data-i18n="m1_t"></h3><p data-i18n="m1_p"></p></article>
+        <article class="momento rv atraso-1"><div class="foto"><img data-foto="brunch" data-w="700"></div><p class="hora" data-i18n="m2_h"></p><h3 data-i18n="m2_t"></h3><p data-i18n="m2_p"></p></article>
+        <article class="momento rv atraso-2"><div class="foto"><img data-foto="friends" data-w="700"></div><p class="hora" data-i18n="m3_h"></p><h3 data-i18n="m3_t"></h3><p data-i18n="m3_p"></p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="faixa-encomenda" aria-labelledby="encomenda-t">
+    <div class="wrap">
+      <div class="foto alta arqueada rv"><img data-foto="tier" data-w="900"></div>
+      <div class="rv">
+        <h2 id="encomenda-t" data-i18n-html="e_t"></h2>
+        <p data-i18n="e_p"></p><br>
+        <a class="btn" href="visitar.html#encomendar" data-i18n="e_cta"></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="galeria" aria-labelledby="galeria-t">
+    <div class="wrap">
+      <h2 id="galeria-t" class="rv" data-i18n="g_t"></h2>
+      <div class="grelha">
+        <div class="foto rv"><img data-foto="lights" data-w="700"></div>
+        <div class="foto rv atraso-1"><img data-foto="macarons" data-w="500"></div>
+        <div class="foto rv atraso-2"><img data-foto="tray" data-w="500"></div>
+        <div class="foto rv atraso-1"><img data-foto="terrace" data-w="900"></div>
+        <div class="foto rv atraso-2"><img data-foto="espresso" data-w="500"></div>
+        <div class="foto rv atraso-3"><img data-foto="pastel" data-w="500"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="faixa-visita" aria-labelledby="visita-t">
+    <div class="wrap">
+      <h2 id="visita-t" class="rv" data-i18n-html="vs_t"></h2>
+      <p class="rv" data-i18n="vs_p"></p>
+      <a class="btn rv" href="visitar.html" data-i18n="vs_cta"></a>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape" id="rodape"></footer>
+<script src="assets/i18n.js"></script>
+<script src="assets/main.js"></script>
+</body>
+</html>

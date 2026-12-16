@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Visitar e encomendar — Belle Époque Café</title>
+<meta name="description" content="Horário, morada, reservas e encomendas de bolos. Site de demonstração.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..600;1,6..96,400..500&family=Jost:wght@400;500&family=Noto+Serif+SC:wght@400;600&family=Noto+Sans+SC:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-pagina="visitar">
+<header class="topo" id="topo"></header>
+
+<main>
+  <header class="cabeca-pagina">
+    <div class="wrap">
+      <h1 class="rv" data-i18n-html="vi_t"></h1>
+      <p class="lead rv" data-i18n="vi_lead"></p>
+    </div>
+  </header>
+
+  <section class="info" style="padding-top:1rem">
+    <div class="wrap">
+      <div class="rv">
+        <h3 data-i18n="vi_hours"></h3>
+        <dl><dt data-i18n="d_week"></dt><dd>8:00 – 19:00</dd><dt data-i18n="d_sat"></dt><dd>9:00 – 20:00</dd><dt data-i18n="d_sun"></dt><dd>9:00 – 14:00</dd></dl>
+      </div>
+      <div class="rv atraso-1">
+        <h3 data-i18n="vi_where"></h3>
+        <address>Rua das Flores, 000<br>4050-000 Porto<br>+351 000 000 000<br>ola@belleepoque.exemplo</address>
+      </div>
+      <div class="rv atraso-2">
+        <h3 data-i18n="vi_how"></h3>
+        <p data-i18n="vi_how_p"></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="formularios" style="padding-top:0">
+    <div class="wrap">
+      <div class="cartao rv" id="reservar">
+        <h2 data-i18n="r_t"></h2>
+        <p data-i18n="r_p"></p>
+        <form data-ok="r_ok">
+          <label><span data-i18n="f_name"></span><input name="nome" autocomplete="name" required></label>
+          <label><span data-i18n="f_phone"></span><input name="tel" type="tel" autocomplete="tel" required></label>
+          <label><span data-i18n="f_day"></span><input name="dia" type="date" required></label>
+          <label><span data-i18n="f_time"></span><input name="hora" type="time" min="08:00" max="18:30" required></label>
+          <label class="inteira"><span data-i18n="f_people"></span>
+            <select name="pessoas"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select></label>
+          <label class="inteira"><span data-i18n="f_notes"></span><textarea name="notas" rows="3"></textarea></label>
+          <div class="inteira"><button class="btn" type="submit" data-i18n="nav_book"></button></div>
+          <p class="confirmacao" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+
+      <div class="cartao rv atraso-1" id="encomendar">
+        <h2 data-i18n="o_t"></h2>
+        <p data-i18n="o_p"></p>
+        <form data-ok="o_ok">
+          <label class="inteira"><span data-i18n="o_cake"></span>
+            <select name="bolo"><option data-i18n="o_c1"></option><option data-i18n="o_c2"></option><option data-i18n="o_c3"></option><option data-i18n="o_c4"></option></select></label>
+          <label><span data-i18n="o_size"></span>
+            <select name="tamanho"><option>6</option><option selected>10</option><option>15</option><option>20+</option></select></label>
+          <label><span data-i18n="o_date"></span><input name="data" type="date" required></label>
+          <label><span data-i18n="f_name"></span><input name="nome" autocomplete="name" required></label>
+          <label><span data-i18n="f_phone"></span><input name="tel" type="tel" autocomplete="tel" required></label>
+          <label class="inteira"><span data-i18n="o_msg"></span><textarea name="mensagem" rows="3"></textarea></label>
+          <div class="inteira"><button class="btn" type="submit" data-i18n="o_send"></button></div>
+          <p class="confirmacao" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq" aria-labelledby="faq-t">
+    <div class="wrap estreito">
+      <h2 id="faq-t" class="rv" data-i18n="faq_t"></h2>
+      <details class="rv"><summary data-i18n="q1"></summary><p data-i18n="a1"></p></details>
+      <details class="rv"><summary data-i18n="q2"></summary><p data-i18n="a2"></p></details>
+      <details class="rv"><summary data-i18n="q3"></summary><p data-i18n="a3"></p></details>
+      <details class="rv"><summary data-i18n="q4"></summary><p data-i18n="a4"></p></details>
+      <details class="rv"><summary data-i18n="q5"></summary><p data-i18n="a5"></p></details>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape" id="rodape"></footer>
+<script src="assets/i18n.js"></script>
+<script src="assets/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A casa — Belle Époque Café</title>
+<meta name="description" content="A história da casa e como fazemos um croissant em três dias. Site de demonstração.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..600;1,6..96,400..500&family=Jost:wght@400;500&family=Noto+Serif+SC:wght@400;600&family=Noto+Sans+SC:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-pagina="casa">
+<header class="topo" id="topo"></header>
+
+<main>
+  <header class="cabeca-pagina">
+    <div class="wrap">
+      <h1 class="rv" data-i18n-html="ca_t"></h1>
+      <p class="lead rv" data-i18n="ca_lead"></p>
+    </div>
+  </header>
+
+  <section class="dividido" style="padding-top:2rem" aria-labelledby="edificio-t">
+    <div class="wrap">
+      <div class="foto alta arqueada rv"><img data-foto="lights" data-w="900"></div>
+      <div class="rv">
+        <h2 id="edificio-t" data-i18n="ca_h1"></h2>
+        <p data-i18n="ca_p1"></p><br>
+        <p data-i18n="ca_p2"></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="dividido inverso" aria-labelledby="quem-t">
+    <div class="wrap">
+      <div class="foto alta rv"><img data-foto="chef" data-w="900"></div>
+      <div class="rv">
+        <h2 id="quem-t" data-i18n="ca_h2"></h2>
+        <p data-i18n="ca_p3"></p><br>
+        <p data-i18n="ca_p4"></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="processo" aria-labelledby="processo-t">
+    <div class="wrap">
+      <h2 id="processo-t" class="rv" data-i18n="pr_t"></h2>
+      <p class="lead rv" data-i18n="pr_p"></p>
+      <ol class="passos">
+        <li class="rv"><span class="quando" data-i18n="pr1_d"></span><h3 data-i18n="pr1_t"></h3><p data-i18n="pr1_p"></p></li>
+        <li class="rv atraso-1"><span class="quando" data-i18n="pr2_d"></span><h3 data-i18n="pr2_t"></h3><p data-i18n="pr2_p"></p></li>
+        <li class="rv atraso-2"><span class="quando" data-i18n="pr3_d"></span><h3 data-i18n="pr3_t"></h3><p data-i18n="pr3_p"></p></li>
+        <li class="rv atraso-3"><span class="quando">8:00</span><h3 data-i18n="pr4_t"></h3><p data-i18n="pr4_p"></p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="ingredientes" aria-labelledby="ingredientes-t">
+    <div class="wrap">
+      <h2 id="ingredientes-t" class="rv" data-i18n="in_t"></h2>
+      <div class="grelha">
+        <article class="rv"><div class="foto"><img data-foto="croissants" data-w="700"></div><h3 data-i18n="in1_t"></h3><p data-i18n="in1_p"></p></article>
+        <article class="rv atraso-1"><div class="foto"><img data-foto="flour" data-w="700"></div><h3 data-i18n="in2_t"></h3><p data-i18n="in2_p"></p></article>
+        <article class="rv atraso-2"><div class="foto"><img data-foto="pour" data-w="700"></div><h3 data-i18n="in3_t"></h3><p data-i18n="in3_p"></p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="faixa-visita">
+    <div class="wrap">
+      <h2 class="rv" data-i18n-html="vs_t"></h2>
+      <p class="rv" data-i18n="vs_p"></p>
+      <a class="btn rv" href="visitar.html#reservar" data-i18n="nav_book"></a>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape" id="rodape"></footer>
+<script src="assets/i18n.js"></script>
+<script src="assets/main.js"></script>
+</body>
+</html>
