@@ -12,7 +12,16 @@
     tier: "photo-1764380746142-b35392fe7428", straw: "photo-1559553156-2e97137af16f",
     pastel: "photo-1761296152332-88ada22be48a", espresso: "photo-1530174883092-c2a7aa3f1cfe"
   };
-  const foto = (k, w) => `https://images.unsplash.com/${FOTOS[k]}?w=${w || 1000}&q=80&auto=format&fit=crop`;
+  /* foto local (assets/img/NOME.jpg); se não existir, usa a do Unsplash */
+  const remota = k => `https://images.unsplash.com/${FOTOS[k]}?w=1400&q=80&auto=format&fit=crop`;
+  const foto = k => `assets/img/${k}.jpg`;
+  document.addEventListener("error", e => {
+    const img = e.target;
+    if (img.tagName === "IMG" && !img.dataset.tentou) {
+      const k = (img.getAttribute("src") || "").match(/assets\/img\/(\w+)\.jpg/);
+      if (k && FOTOS[k[1]]) { img.dataset.tentou = 1; img.src = remota(k[1]); }
+    }
+  }, true);
 
   const VITRINE = [["i_croissant", 2.2, "croissants"], ["i_pain", 2.6, "board"], ["i_paris", 5.2, "pastries"],
     ["i_lemon", 4.5, "tarts"], ["i_macarons", 9, "macarons2"], ["i_fruit", 4.8, "straw"]];
